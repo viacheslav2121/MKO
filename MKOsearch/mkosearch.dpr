@@ -1,19 +1,21 @@
 library mkosearch;
 
-{ Important note about DLL memory management: ShareMem must be the
-  first unit in your library's USES clause AND your project's (select
-  Project-View Source) USES clause if your DLL exports any procedures or
-  functions that pass strings as parameters or function results. This
-  applies to all strings passed to and from your DLL--even those that
-  are nested in records and classes. ShareMem is the interface unit to
-  the BORLNDMM.DLL shared memory manager, which must be deployed along
-  with your DLL. To avoid using BORLNDMM.DLL, pass string information
-  using PChar or ShortString parameters.
-
-  Important note about VCL usage: when this DLL will be implicitly
-  loaded and this DLL uses TWicImage / TImageCollection created in
-  any unit initialization section, then Vcl.WicImageInit must be
-  included into your library's USES clause. }
+{
+1. ‘ункционал поиска списка файлов по маске и стартовой папке поиска.
+ќжидаемый результат - количество найденных файлов, например, входные
+параметры: (У*.txtФ, УP:\Documents\Ф).
+ƒополнительно:
+  - возврат списка полных путей найденных файлов.
+  - возможность запустить одну задачу поиска передава€ несколько масок или
+  - возможность добавить дополнительные параметры поиска на усмотрение
+исполнител€.
+2. ‘ункционал поиска вхождений последовательности символов в файле (в этой-же .dll).
+ќжидаемый результат - количество найденных вхождений. Ќапример, (УlibsecФ, Уp:\Dumps\BigFile.binФ).
+«десь УlibsecФ- однобайтовые символы, поиск в бинарном файле.
+ƒополнительно:
+  - возможность поиска одновременно нескольких последовательностей символов (УlibsecФ, УbinsecФ).
+  - возврат списка позиций найденных вхождений дл€ каждого из искомых слов.
+ }
 
 uses
   System.SysUtils,
