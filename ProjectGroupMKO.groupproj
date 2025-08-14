@@ -1,0 +1,36 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{0C4179F7-14C5-46B7-8E2F-12DD56EF68C3}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="MKO\mko.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="mko">
+        <MSBuild Projects="MKO\mko.dproj"/>
+    </Target>
+    <Target Name="mko:Clean">
+        <MSBuild Projects="MKO\mko.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="mko:Make">
+        <MSBuild Projects="MKO\mko.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="mko"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="mko:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="mko:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

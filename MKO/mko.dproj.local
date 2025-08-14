@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.314,=C:\ПРОЕКТЫ\Delphi\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.296,=C:\ПРОЕКТЫ\Delphi\Unit1.pas</Transaction>
+    <Transaction>2025.08.14 09:13:03.458,=C:\ПРОЕКТЫ\Delphi\Unit1.pas</Transaction>
+    <Transaction>2025.08.14 09:13:42.245,C:\ПРОЕКТЫ\MKOSystemsTest\MKO\uMain.dfm=C:\ПРОЕКТЫ\Delphi\Unit1.dfm</Transaction>
+    <Transaction>2025.08.14 09:13:42.245,C:\ПРОЕКТЫ\MKOSystemsTest\MKO\uMain.pas=C:\ПРОЕКТЫ\Delphi\Unit1.pas</Transaction>
+    <Transaction>2025.08.14 09:13:49.054,C:\ПРОЕКТЫ\MKOSystemsTest\MKO\mko.dproj=C:\ПРОЕКТЫ\Delphi\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
